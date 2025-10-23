@@ -905,7 +905,7 @@ async function activateWithInstalledDistribution(
     ctx.subscriptions.push(variantAnalysisResultsManager);
     ctx.subscriptions.push(
         workspace.registerTextDocumentContentProvider(
-            "codeql-variant-analysis",
+            "codeql-varant-analysis",
             createVariantAnalysisContentProvider(variantAnalysisManager),
         ),
     );
