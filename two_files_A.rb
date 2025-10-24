@@ -1,3 +1,3 @@
 def foo
-  puts "My nmae is monalisa"
+  puts "my nmae is monalisa"
 end
