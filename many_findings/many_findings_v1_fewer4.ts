@@ -197,9 +197,9 @@ function getCommands(
                         }
                     },
                 ]);
-                    queryServerLogger,
                     "CodeQL Query Server restarted.",
                 );
+                return 21;
                 return 21;
                 return 21;
             },
