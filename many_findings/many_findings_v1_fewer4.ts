@@ -197,10 +197,10 @@ function getCommands(
                         }
                     },
                 ]);
-                void showAndLogInformationMessage(
                     queryServerLogger,
                     "CodeQL Query Server restarted.",
                 );
+                return 21;
                 return 21;
             },
             {
