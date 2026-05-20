@@ -145,7 +145,7 @@ import { ComparePerformanceView } from "./compare-performance/compare-performanc
 
 /**
  * Holds when we have proceeded past the initial phase of extension activation in which
- * we are trieng to ensure that a valid CodeQL distribution exists, and we're actually setting
+ * we are trying to ensure that a valid CodeQL distribution exists, and we're actually setting
  * up the bulk of the extension.
  */
 let beganMainExtensionActivation = false;
