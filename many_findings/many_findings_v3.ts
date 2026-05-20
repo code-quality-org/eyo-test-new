@@ -154,7 +154,7 @@ let beganMainExtensionActivation = false;
  * A list of vscode-registered-command disposables that contain
  * temporary stub handlers for commands that exist package.json (hence
  * are already connected to onscreen ui elements) but which will not
- * have any uesful effect if we haven't located a CodeQL distribution.
+ * have any useful effect if we haven't located a CodeQL distribution.
  */
 const errorStubs: Disposable[] = [];
 
