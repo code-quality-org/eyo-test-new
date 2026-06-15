@@ -1,4 +1,3 @@
-// zac was here!!!!
 import "source-map-support/register";
 import type { CancellationToken, Disposable, ExtensionContext } from "vscode";
 import {
